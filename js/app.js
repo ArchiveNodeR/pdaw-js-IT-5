@@ -41,4 +41,44 @@ function calculateTotalPrice(count) {
     return total;
 }
 
+function updateUI() {
 
+    countDisplay.textContent = currentCount;
+    const totalPrice = calculateTotalPrice(currentCount);
+    totalDisplay.textContent = `${totalPrice}`;
+
+    //minus btn-functionality
+
+    if (currentCount <= 0) {
+        btnMinus.classList.add('disabled');
+    } else {
+        btnMinus.classList.remove('disabled');
+        btnMinus.classList.add('enabled');
+    }   
+
+    //plus btn-functionality
+
+    if (currentCount >= MAX_TICKETS) {
+        btnPlus.classList.add('disabled');
+    } else {
+        btnPlus.classList.remove('disabled');
+
+    }
+
+    // logic for messages
+
+    if (currentCount >= DISCOUNT_THRESHOLD) {
+        msg10.style.display = 'block';
+    } else {
+        msg10.style.display = 'none';
+    }
+
+    if (currentCount >= MAX_TICKETS) {
+        msgMax.style.display = 'block';
+    } else {
+        msgMax.style.display = 'none';
+    }
+
+}
+
+updateUI();
