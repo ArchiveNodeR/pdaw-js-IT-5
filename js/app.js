@@ -31,3 +31,14 @@ btnReset.addEventListener('click', () => {
     currentCount = 0;
     updateUI();
 });
+
+function calculateTotalPrice(count) {
+    let total = count * PRICE_PER_TICKET;
+    if (count >= DISCOUNT_THRESHOLD) {
+        total -= (total * DISCOUNT_PERCENT) / 100;
+    }
+
+    return total;
+}
+
+
