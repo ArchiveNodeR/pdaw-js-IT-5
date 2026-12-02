@@ -2,3 +2,17 @@ const PRICE_PER_TICKET = 80;
 const MAX_TICKETS = 8;
 const DISCOUNT_THRESHOLD = 5;
 const DISCOUNT_PERCENT = 10;
+
+const btnMinus = document.getElementById('btn-minus');
+const btnPlus = document.getElementById('btn-plus');
+const btnReset = document.getElementById('btn-reset');
+const countDisplay = document.getElementById('ticket-count');
+const totalDisplay = document.getElementById('total-display');
+const msg10 = document.getElementById('msg-10');
+const msgMax = document.getElementById('msg-max');
+
+let currentCount = 0;
+
+btnPlus.addEventListener('click', () => {
+    console.log('Plus button clicked');
+});
