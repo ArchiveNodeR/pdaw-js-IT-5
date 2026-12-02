@@ -1,1 +1,3 @@
-# pdaw-js-IT-5
+Dodon Alexandru
+IT11Z
+Varianta 6

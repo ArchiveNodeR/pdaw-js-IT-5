@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <div class="card">
+        <div class="header">
+            <h1>🎬 Cinematograful Lumina</h1>
+            <p>Bilete la filmul de seară</p>
+        </div>
+
+     <div class="ticket-label">Bilete la film</div>
+
+        <div class="counter-container">
+            <button id="btn-minus" class="btn-circle disabled">−</button>
+            
+            <span id="ticket-count">0</span>
+            
+            <button id="btn-plus" class="btn-circle active">+</button>
+        </div>
+
+        <div class="price-info">80 lei / bilet</div>
+        
+        <div class="total-price">Total: <span id="total-display">0 lei</span></div>
+
+        <div class="messages">
+            <div id="msg-10" class="discount-msg discount-10">Reducere 10% de la 5 bilete</div>
+            <div id="msg-max" class="discount-msg discount-max">Cel mult 8 bilete la o comandă</div>
+        </div>
+
+        <button id="btn-reset" class="reset-btn">Resetează</button>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+
+</html>
