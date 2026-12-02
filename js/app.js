@@ -47,25 +47,25 @@ function updateUI() {
     const totalPrice = calculateTotalPrice(currentCount);
     totalDisplay.textContent = `${totalPrice}`;
 
-    //minus btn-functionality
-
-    if (currentCount <= 0) {
+    if (currentCount === 0) {
         btnMinus.classList.add('disabled');
+        btnMinus.classList.remove('active');
+        btnMinus.disabled = true;
     } else {
         btnMinus.classList.remove('disabled');
-        btnMinus.classList.add('enabled');
-    }   
-
-    //plus btn-functionality
-
-    if (currentCount >= MAX_TICKETS) {
-        btnPlus.classList.add('disabled');
-    } else {
-        btnPlus.classList.remove('disabled');
-
+        btnMinus.classList.add('active');
+        btnMinus.disabled = false;
     }
 
-    // logic for messages
+    if (currentCount === MAX_TICKETS) {
+        btnPlus.classList.add('disabled');
+        btnPlus.classList.remove('active');
+        btnPlus.disabled = true;
+    } else {
+        btnPlus.classList.remove('disabled');
+        btnPlus.classList.add('active');
+        btnPlus.disabled = false;
+    }
 
     if (currentCount >= DISCOUNT_THRESHOLD) {
         msg10.style.display = 'block';
@@ -80,5 +80,3 @@ function updateUI() {
     }
 
 }
-
-updateUI();
