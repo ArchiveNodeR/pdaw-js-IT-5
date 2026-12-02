@@ -14,5 +14,20 @@ const msgMax = document.getElementById('msg-max');
 let currentCount = 0;
 
 btnPlus.addEventListener('click', () => {
-    console.log('Plus button clicked');
+    if (currentCount < MAX_TICKETS) {
+        currentCount++;
+        updateUI();
+    }
+});
+
+btnMinus.addEventListener('click', () => {
+    if (currentCount > 0) {
+        currentCount--;
+        updateUI();
+    }
+});
+
+btnReset.addEventListener('click', () => {
+    currentCount = 0;
+    updateUI();
 });
